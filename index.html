@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: "#4f46e5",
+            secondary: "#9333ea"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full flex justify-between items-center px-6 py-4 shadow-md bg-white/80 backdrop-blur dark:bg-gray-800/80 z-50">
+    <h1 class="text-2xl font-bold text-primary">MyBrand</h1>
+
+    <div class="hidden md:flex space-x-6">
+      <a href="#home" class="hover:text-primary">Home</a>
+      <a href="#features" class="hover:text-primary">Features</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </div>
+
+    <button onclick="toggleDark()" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-indigo-700">
+      Toggle Dark
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="text-center py-28 px-6 scroll-mt-20">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+      Build Modern UI with Tailwind CSS
+    </h2>
+    <p class="max-w-2xl mx-auto text-lg mb-8">
+      Utility-first CSS framework for rapid UI development.
+    </p>
+    
+    <img 
+      src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+      class="mx-auto rounded-xl shadow-lg mb-8 w-full max-w-3xl"
+      alt="coding workspace"
+    >
+
+    <button class="bg-primary text-white px-6 py-3 rounded-lg hover:scale-105 transition">
+      Get Started
+    </button>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="px-6 py-16 bg-gray-100 dark:bg-gray-800 scroll-mt-20">
+    <h3 class="text-3xl font-bold text-center mb-12">Features</h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+             class="rounded mb-4" alt="">
+        <h4 class="text-xl font-semibold mb-3">Utility-First</h4>
+        <p>Build designs directly in your HTML.</p>
+      </div>
+
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f"
+             class="rounded mb-4" alt="">
+        <h4 class="text-xl font-semibold mb-3">Responsive Design</h4>
+        <p>Mobile-first responsive system.</p>
+      </div>
+
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+             class="rounded mb-4" alt="">
+        <h4 class="text-xl font-semibold mb-3">Custom Themes</h4>
+        <p>Easy customization with config.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Flex Section -->
+  <section class="flex flex-col md:flex-row items-center px-6 py-16 gap-10">
+    
+    <div class="flex-1">
+      <h3 class="text-3xl font-bold mb-4">Why Tailwind?</h3>
+      <p class="mb-4">
+        Faster UI development with utility classes.
+      </p>
+      <button class="bg-secondary text-white px-5 py-2 rounded hover:bg-purple-700">
+        Learn More
+      </button>
+    </div>
+
+    <div class="flex-1">
+      <img 
+        src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+        class="rounded-lg shadow-lg"
+        alt="team work">
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="px-6 py-16 bg-gray-100 dark:bg-gray-800 scroll-mt-20">
+    <h3 class="text-3xl font-bold text-center mb-8">Contact Us</h3>
+
+    <form class="max-w-xl mx-auto space-y-4">
+      <input type="text" placeholder="Name"
+        class="w-full px-4 py-2 border rounded focus:ring-2 focus:ring-primary">
+
+      <input type="email" placeholder="Email"
+        class="w-full px-4 py-2 border rounded focus:ring-2 focus:ring-primary">
+
+      <textarea placeholder="Message"
+        class="w-full px-4 py-2 border rounded focus:ring-2 focus:ring-primary"></textarea>
+
+      <button class="w-full bg-primary text-white py-2 rounded hover:bg-indigo-700">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-white dark:bg-gray-800">
+    <p>© 2026 MyBrand</p>
+  </footer>
+
+  <script>
+    function toggleDark() {
+      document.documentElement.classList.toggle('dark');
+    }
+  </script>
+
+</body>
+</html>
